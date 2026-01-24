@@ -28,7 +28,3 @@ def change_current_player(board:complex):
         return 'yellow'
 
 
-            
-def clrscr():
-    import os
-    os.system('cls' if os.name == 'nt' else 'clear')

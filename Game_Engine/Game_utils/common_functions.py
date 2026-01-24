@@ -7,3 +7,7 @@ def cell_to_index(text:str):
 
 def index_to_cell(row:int,col:int):
     return col_ref[col]+str(row)
+
+def clrscr():
+    import os
+    os.system('cls' if os.name == 'nt' else 'clear')
