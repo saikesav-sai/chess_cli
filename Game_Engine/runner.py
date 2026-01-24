@@ -1,10 +1,11 @@
-from Game_Runner.Game_utils import util
-from Game_Runner.Game_Rules  import move_rules
-from Game_Runner.Error_handler import error_catcher
+from Game_Engine.Game_Rules import move_validator
+from Game_Engine.Game_utils import util
+from Game_Engine.Game_Rules  import game_rules
+from Game_Engine.Error_handler import error_catcher
 
 def runner(board):
 
-    while  not move_rules.is_check_mate(board):
+    while  not game_rules.is_check_mate(board):
         error=board.error
         # if error found in previous input
         if error.flag:
@@ -16,7 +17,7 @@ def runner(board):
         util.clrscr()
 
     # clearing error after every move
-    error.flage=False
+    error.flag=False
     return util.get_winner(board)
 
 
@@ -27,7 +28,7 @@ def perform_move(board,error):
     print(f"{board.current_player}'s move")
     source_cell,distination_cell=util.take_user_input()
     
-    if util.is_legal_input(board,source_cell,distination_cell):
+    if move_validator.is_legal_input(board,source_cell,distination_cell):
         util.update_piece_position(board,source_cell,distination_cell)
         return True
     board.error=error_catcher.Error(True,'illegal_input',f'please provide correct source cell: previous input - {source_cell},{distination_cell} ')
