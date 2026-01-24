@@ -12,6 +12,7 @@ class Board:
     row_ref=static_variables.row_ref
     current_player='green'
     error=error_catcher.Error()
+    state='palying'
     def __init__(self):
         for i in range(8):
            self.yellow['pawn'][i]=common_functions.index_to_cell(2,i)

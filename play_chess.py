@@ -7,8 +7,8 @@ class chess:
     def __init__(self):
         board=build_board(self)
         print("----------------WELCOME TO CHESS ENJOY ------------")
-        winner=runner(board)
-        print(f" {winner} player WON")
+        runner(board)
+        
 
 chess()
 
