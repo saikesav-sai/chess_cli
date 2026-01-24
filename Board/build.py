@@ -10,7 +10,7 @@ class Board:
     piece_ref=static_variables.piece_ref
     col_ref=static_variables.col_ref
     row_ref=static_variables.row_ref
-    current_player='green'
+    current_player='yellow'
     error=error_catcher.Error()
     state='palying'
     def __init__(self):
