@@ -15,7 +15,7 @@ def runner(board):
             board.error=error_catcher.Error() # clearing the error
 
 
-        if perform_move(board,error):
+        if perform_move(board):
             util.update_current_player(board)
         common_functions.clrscr()
 
@@ -30,22 +30,22 @@ def runner(board):
 
 
 
-def perform_move(board,error):
+def perform_move(board):
     
     util.print_board(board)
     print(f"{board.current_player}'s move")
-    input=util.take_user_input()
-    print(input)
-    if input == 'q': # if the user input is q raise a Abort error
-        board.error=error_catcher.Error(True,'Abort','User Aborted :(')
-        return True
+
+    input=util.take_user_input(board)
+    if board.error.flag and board.error.type in ['Abort','input_error']: # Error in input
+        return False
 
     source_cell,distination_cell=map(str,input)
     
-    if move_validator.is_legal_input(board,source_cell,distination_cell):
+    if move_validator.is_legal_move(board,source_cell,distination_cell):
         util.update_piece_position(board,source_cell,distination_cell)
         return True
-    board.error=error_catcher.Error(True,'illegal_input',f'please provide correct source cell: previous input - {source_cell},{distination_cell} ')
+    
+    board.error=error_catcher.Error(True,'illegal_input',f'please provide correct input: previous input - {source_cell},{distination_cell} ')
     return False
     
     
