@@ -7,7 +7,7 @@ A chess game that you can play in your terminal! I made this project to get expe
 
 ## Features
 
-- use can paly chess in your terminal, FYI this is does not contain full piece movements and rules but most of them are implemented
+- you can paly chess in your terminal, FYI this is does not contain full piece movements and rules, but most of them are implemented
 
 ## Installation
 
@@ -72,8 +72,6 @@ Chess_cli/
 └── README.md
 ```
 
-## Development
-
 ### Running Tests
 
 ```bash
@@ -81,14 +79,14 @@ python -m pytest tests/
 ```
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under The GNU GENERAL PUBLIC LICENSE.
 
 ## Author
 
 **Sai Kesav**
 - Email: saikessav67254@gmail.com
 - GitHub: [@saikesav-sai](https://github.com/saikesav-sai)
-- portfolioi: [saikesav.Tech](https://saikesav.Tech/)
+- portfolioi: [saikesav.tech](https://saikesav.tech/)
 
 
 Made with ❤️ by ME
