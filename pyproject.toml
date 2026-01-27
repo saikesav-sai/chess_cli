@@ -29,8 +29,8 @@ Homepage = "https://github.com/saikesav-sai/chess_cli"
 chess_cli = "chess_cli.__main__:main"
 
 [tool.bumpver]
-current_version = "2026.1001-alpha"
-version_pattern = "YYYY.BUILD[-TAG]"
+current_version ="1.0.0"
+version_pattern = "MAJOR.MINOR.PATCH"
 commit_message = "bump version {old_version} -> {new_version}"
 tag_message = "{new_version}"
 tag_scope = "default"
