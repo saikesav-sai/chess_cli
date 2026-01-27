@@ -31,10 +31,14 @@ def is_cell_occupied(cell:str,board:complex)->bool:
 def remove_piece_at_cell(cell:str,board:complex):
     for player_name in ['yellow','green']:
         player_data=getattr(board,player_name)
-        for _,pieces in player_data.items():
+        for type,pieces in player_data.items():
             if cell in pieces:
-                pieces.remove(cell)  # removing the piece
+                remove_possible_position_data(type,pieces.index(cell),getattr(board,player_name+'_possible_positions')) 
+                pieces.remove(cell)  # removing the piece             
                 return
+            
+def remove_possible_position_data(type:str,index:int,possible_position_date:dict):
+    possible_position_date[type].pop(index)
 
 
 def change_current_player(board:complex):

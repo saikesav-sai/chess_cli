@@ -16,7 +16,7 @@ def update_piece_position(board:compile,source_cell:str,distination_cell:str):
 
 
 def get_winner(board:complex):
-    return common_functions.change_current_player(board)
+    return board.current_player
 
 def update_current_player(board:complex):
     board.current_player=common_functions.change_current_player(board)

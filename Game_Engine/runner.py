@@ -1,6 +1,5 @@
-from Game_Engine.Game_Rules import move_validator
-from Game_Engine.Game_utils import util,common_functions
-from Game_Engine.Game_Rules  import game_rules
+from Game_Engine.Game_Rules import move_validator,game_rules
+from Game_Engine.Game_utils import util,common_functions,board_printing
 from Game_Engine.Error_handler import error_catcher,error_printer
 
 def runner(board):
@@ -14,7 +13,9 @@ def runner(board):
                 break
             board.error=error_catcher.Error() # clearing the error
 
-
+        if game_rules.is_check(board):
+            board_printing.print_check_message(board.current_player)
+            
         if perform_move(board):
             util.update_current_player(board)
         common_functions.clrscr()

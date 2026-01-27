@@ -26,3 +26,6 @@ def put_pieces_on_board(yellow,green):
 
     return cells
 
+def print_check_message(player:str):
+    print(f"\033[91mCheck for {player} player!\033[00m")
+
