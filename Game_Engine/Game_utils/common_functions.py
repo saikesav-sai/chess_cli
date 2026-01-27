@@ -19,3 +19,26 @@ def get_piece_type_at_cell(cell:str,player:complex)-> str:
             if piece==cell:
                 piece_type=piece_type
     return piece_type if piece_type else ''
+
+def is_cell_occupied(cell:str,board:complex)->bool:
+    for player_name in ['yellow','green']:
+        player_data=getattr(board,player_name)
+        for _,pieces in player_data.items():
+            if cell in pieces:
+                return True
+    return False
+
+def remove_piece_at_cell(cell:str,board:complex):
+    for player_name in ['yellow','green']:
+        player_data=getattr(board,player_name)
+        for _,pieces in player_data.items():
+            if cell in pieces:
+                pieces.remove(cell)  # removing the piece
+                return
+
+
+def change_current_player(board:complex):
+    if board.current_player == 'yellow':
+        return 'green'
+    else:
+        return 'yellow'

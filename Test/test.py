@@ -5,7 +5,9 @@ from Game_Engine.runner import runner
 
 class Test:
 
-    moves = ["e2 e4","e7 e5","g1 f3","b8 c6","f1 c4","g8 f6","q"]
+    moves = ["e2 e4","e7 e5","g1 f3","b8 c6","f1 c4","g8 f6","f3 e5","c6 e5","c4 f7","e8 f7","d2 d4","e5 c4","d4 e5","f6 e4","d1 d8","c4 e5","q"]
+
+
 
     start_time=None
         
