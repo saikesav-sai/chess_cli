@@ -1,4 +1,4 @@
-# check, checkmate, stalemate, castling, en passant, promotion
+# check, checkmate, castling, en passant, promotion
 
 def is_check(board):
     # variables
@@ -8,7 +8,6 @@ def is_check(board):
 
     opponent_player_possible_positions= getattr(board,oppenent_player_name+'_possible_positions')
     current_player_king_pos=current_player_data['king'][0]
-    
 
     if is_in_check(current_player_king_pos,opponent_player_possible_positions):
         return True
@@ -24,6 +23,7 @@ def is_in_check(king_pos,possible_positions):
 def is_check_mate(board):
     oppenent_player_name = 'green' if board.current_player == 'yellow' else 'yellow'
     oppenent_player_data= getattr(board,oppenent_player_name)
+    
     opponent_player_king_pos=oppenent_player_data['king'][0]
     current_player_possible_positions= getattr(board,board.current_player+'_possible_positions')
 

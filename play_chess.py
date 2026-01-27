@@ -6,7 +6,11 @@ from Game_Engine.runner import runner
 class chess:
     def __init__(self):
         board=build_board(self)
-        print("----------------WELCOME TO CHESS ENJOY ------------")
+        print("----------------WELCOME TO CHESS --------------")
+        print("Input format (e.g., e2 e4)")
+        print("Press q to quit the game anytime")
+        print("-----------------------------------------------")
+        print("Made by - Sai Kesav")
         runner(board)
         
 

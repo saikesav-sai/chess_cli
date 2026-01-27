@@ -1,4 +1,5 @@
 from Game_Engine.static_variables import col_ref,row_ref
+
 def cell_to_index(text:str):
     text=list(text)
     col=text[0]
@@ -12,13 +13,23 @@ def clrscr():
     import os
     os.system('cls' if os.name == 'nt' else 'clear')
 
-def get_piece_type_at_cell(cell:str,player:complex)-> str:
-    piece_type:str=None
+def _piece_type_at_cell(cell:str,player:complex)-> str:
+    type:str=None
     for piece_type,pieces in player.items():
         for piece in pieces:
             if piece==cell:
-                piece_type=piece_type
-    return piece_type if piece_type else ''
+                type=piece_type
+                break
+    return type if type else ''
+
+def _piece_index_at_cel(cell:str,player:complex)-> int:
+    index:int=-1
+    for piece_type,pieces in player.items():
+        for piece in pieces:
+            if piece==cell:
+                index=pieces.index(cell)
+                break
+    return index if index != -1 else -1
 
 def is_cell_occupied(cell:str,board:complex)->bool:
     for player_name in ['yellow','green']:

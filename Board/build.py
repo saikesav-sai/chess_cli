@@ -1,19 +1,17 @@
-import Board.Pieces.pieces as pieces
-import Game_Engine.static_variables as static_variables
+from Game_Engine import static_variables
 from Game_Engine.Game_utils import common_functions
-from Game_Engine.Error_handler import error_catcher
-class Board:
+from Game_Engine.Error_handler import set_error
 
-    
-    yellow=pieces.yellow
-    green=pieces.green
+class Board:
+    yellow=static_variables.yellow
+    green=static_variables.green
     yellow_possible_positions={}
     green_possible_positions={}
     piece_ref=static_variables.piece_ref
     col_ref=static_variables.col_ref
     row_ref=static_variables.row_ref
     current_player='yellow'
-    error=error_catcher.Error()
+    error=set_error.Error()
     state='palying'
     def __init__(self):
         for i in range(8):

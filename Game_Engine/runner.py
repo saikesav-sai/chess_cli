@@ -1,6 +1,7 @@
+from Game_Engine.Error_handler import set_error
 from Game_Engine.Game_Rules import move_validator,game_rules
 from Game_Engine.Game_utils import util,common_functions,board_printing
-from Game_Engine.Error_handler import error_catcher,error_printer
+from Game_Engine.Error_handler import error_printer
 
 def runner(board):
 
@@ -11,7 +12,7 @@ def runner(board):
             error_printer.Print_message(error)
             if error.type == 'Abort':
                 break
-            board.error=error_catcher.Error() # clearing the error
+            board.error=set_error.Error() # clearing the error
 
         if game_rules.is_check(board):
             board_printing.print_check_message(board.current_player)
@@ -26,7 +27,7 @@ def runner(board):
         print(f" {util.get_winner(board)} player WON")
         return
     
-    
+
     return 
 
 
@@ -34,7 +35,7 @@ def runner(board):
 def perform_move(board):
     
     util.print_board(board)
-    print(f"{board.current_player}'s move")
+    
 
     input=util.take_user_input(board)
     if board.error.flag and board.error.type in ['Abort','input_error']: # Error in input
@@ -46,7 +47,7 @@ def perform_move(board):
         util.update_piece_position(board,source_cell,distination_cell)
         return True
     
-    board.error=error_catcher.Error(True,'illegal_input',f'please provide correct input: previous input - {source_cell},{distination_cell} ')
+    board.error=set_error.Error(True,'illegal_input',f'please provide correct input: previous input - {source_cell},{distination_cell} ')
     return False
     
     
