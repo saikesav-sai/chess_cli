@@ -6,13 +6,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chess_cli"
-version =  "1.0.1"
+version =  "1.0.2"
 description = "A command-line chess game"
 readme = "README.md"
 authors = [{ name = "sai kesav", email = "saikessav67254@gmail.com" }]
 license = { file = "LICENSE" }
 classifiers = [
-    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: GNU License",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
 ]
@@ -26,7 +26,7 @@ requires-python = ">=3.9"
 Homepage = "https://github.com/saikesav-sai/chess_cli"
 
 [project.scripts]
-chess_cli = "chess_cli.__main__:main"
+chess-cli = "chess_cli.__main__:main"
 
 [tool.bumpver]
 current_version = "1.0.1"
