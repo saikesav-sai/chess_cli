@@ -5,7 +5,7 @@ requires = ["setuptools>=61.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "Chess_cli"
+name = "chess_cli"
 version = "1.0.0"
 description = "A command-line chess game"
 readme = "README.md"
@@ -19,7 +19,6 @@ classifiers = [
 keywords = ["chess", "game", "chess_cli"]
 dependencies = [
     'colorama>=0.4.4',
-    'tomli; python_version < "3.11"',
 ]
 requires-python = ">=3.9"
 

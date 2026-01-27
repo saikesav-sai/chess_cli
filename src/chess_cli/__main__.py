@@ -1,6 +1,6 @@
 from colorama import Fore,Back,Style
-from Board.build import build_board
-from Game_Engine.runner import runner
+from chess_cli.Board.build import build_board
+from chess_cli.Game_Engine.runner import runner
 
 
 class chess:

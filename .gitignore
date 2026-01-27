@@ -1,1 +1,4 @@
 **/__pycache__
+**/chess_cli.egg-info
+/build
+
