@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chess_cli"
-version =  "1.0.0"
+version =  "1.0.1"
 description = "A command-line chess game"
 readme = "README.md"
 authors = [{ name = "sai kesav", email = "saikessav67254@gmail.com" }]
@@ -29,7 +29,7 @@ Homepage = "https://github.com/saikesav-sai/chess_cli"
 chess_cli = "chess_cli.__main__:main"
 
 [tool.bumpver]
-current_version = "1.0.0"
+current_version = "1.0.1"
 version_pattern = "MAJOR.MINOR.PATCH"
 commit_message = "bump version {old_version} -> {new_version}"
 tag_message = "{new_version}"
