@@ -14,7 +14,7 @@ A chess game that you can play in your terminal! I made this project to get expe
 ### From PyPI (Recommended)
 
 ```bash
-I will update the Command once the package is published to PyPI
+pip install kesav-chess-cli
 ```
 
 ### From Source
@@ -35,7 +35,7 @@ pip install -e .
 After installation, simply run:
 
 ```bash
-chess_cli
+chess-cli
 ```
 
 ### How to Play
@@ -55,9 +55,9 @@ Moves are entered using chess notation:
 ## Project Structure
 
 ```
-Chess_cli/
+chess_cli/
 ├── src/
-│   └── reader/
+│   └── chess_cli/
 │       ├── play_chess.py          # Main game entry point
 │       ├── Board/
 │       │   └── build.py           # Board initialization
@@ -84,7 +84,7 @@ This project is licensed under The GNU GENERAL PUBLIC LICENSE.
 ## Author
 
 **Sai Kesav**
-- Email: saikessav67254@gmail.com
+- Email: saikesav67254@gmail.com
 - GitHub: [@saikesav-sai](https://github.com/saikesav-sai)
 - portfolioi: [saikesav.tech](https://saikesav.tech/)
 
